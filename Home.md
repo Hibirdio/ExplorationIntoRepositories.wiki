@@ -1,0 +1,4 @@
+This is the ExplorationIntoRepositories wiki!
+It's 2:12AM (Central Time) on a Friday, April 9th and today I am standing here today... just kidding. I have created a GitHub Repository to satisfy the wants of my CS teacher. I can't stop thinking about 2 people in particular and how they sort of relate to repositories, the future, and computers. I hope my identity is cryptic enough, although people who know me may find 89 a particularly suspicious number. If you ask about the 2 people, it is likely I have forgotten. To remind myself:
+* black and white photographs
+* how shallow a high-schooler can be
